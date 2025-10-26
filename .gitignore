@@ -1,0 +1,13 @@
+# Gradle
+.gradle/
+build/
+**/build/
+!gradle/wrapper/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
